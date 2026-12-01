@@ -7,11 +7,11 @@
 
 <style>
 :root{
-    --primary:#4DA6FF;      
-    --secondary:#FF8C42;   
-    --dark:#1F2937;
+    --primary:#21C4C4;
+    --dark:#242B3D;
+    --accent:#FF2E63;
     --light:#FFFFFF;
-    --gray:#6B7280;
+    --gray:#E5E5E5;
 }
 
 *{
@@ -34,7 +34,11 @@ header{
     justify-content:center;
     text-align:center;
     padding:2rem;
-    background:linear-gradient(135deg,#4DA6FF,#FF8C42);
+     background:linear-gradient(
+        135deg,
+        #21C4C4,
+        #242B3D
+    );
     color:white;
 }
 
@@ -62,8 +66,9 @@ header{
 .btn{
     display:inline-block;
     padding:12px 24px;
-   background:#FFFFFF;
-    color:#4DA6FF;
+  background:white;
+    color:#242B3D;
+    font-weight:bold;
     text-decoration:none;
     border-radius:999px;
     font-weight:bold;
@@ -71,6 +76,8 @@ header{
 }
 
 .btn:hover{
+    background:#FF2E63;
+    color:white;
     transform:translateY(-3px);
 }
 
@@ -100,7 +107,8 @@ section{
 }
 
 .skill{
-    background:white;
+   background:#21C4C4;
+    color:white;
     padding:10px 18px;
     border-radius:25px;
     box-shadow:0 2px 8px rgba(0,0,0,0.08);
@@ -113,8 +121,8 @@ section{
 }
 
 .card{
-     background:#F8FBFF;
-    border:1px solid #D6EFFF;
+      background:white;
+    border-top:6px solid #21C4C4;
     border-radius:15px;
     overflow:hidden;
     box-shadow:0 10px 25px rgba(0,0,0,.08);
