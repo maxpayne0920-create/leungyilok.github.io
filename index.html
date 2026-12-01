@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Your Name | GitHub Portfolio</title>
+
+<style>
+:root{
+    --primary:#2563eb;
+    --dark:#0f172a;
+    --light:#f8fafc;
+    --gray:#64748b;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Inter,Segoe UI,sans-serif;
+}
+
+body{
+    background:var(--light);
+    color:var(--dark);
+    line-height:1.6;
+}
+
+header{
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    padding:2rem;
+    background:linear-gradient(135deg,#2563eb,#7c3aed);
+    color:white;
+}
+
+.hero{
+    max-width:800px;
+}
+
+.hero img{
+    width:180px;
+    height:180px;
+    border-radius:50%;
+    border:5px solid white;
+    margin-bottom:1.5rem;
+}
+
+.hero h1{
+    font-size:3rem;
+    margin-bottom:1rem;
+}
+
+.hero p{
+    font-size:1.2rem;
+    margin-bottom:2rem;
+}
+
+.btn{
+    display:inline-block;
+    padding:12px 24px;
+    background:white;
+    color:var(--primary);
+    text-decoration:none;
+    border-radius:999px;
+    font-weight:bold;
+    transition:.3s;
+}
+
+.btn:hover{
+    transform:translateY(-3px);
+}
+
+section{
+    max-width:1100px;
+    margin:auto;
+    padding:5rem 2rem;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:3rem;
+    font-size:2rem;
+}
+
+.about{
+    text-align:center;
+    max-width:700px;
+    margin:auto;
+}
+
+.skills{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:12px;
+}
+
+.skill{
+    background:white;
+    padding:10px 18px;
+    border-radius:25px;
+    box-shadow:0 2px 8px rgba(0,0,0,0.08);
+}
+
+.projects{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:white;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card img{
+    width:100%;
+    height:180px;
+    object-fit:cover;
+}
+
+.card-content{
+    padding:1.5rem;
+}
+
+.card h3{
+    margin-bottom:10px;
+}
+
+.card a{
+    color:var(--primary);
+    text-decoration:none;
+    font-weight:600;
+}
+
+.contact{
+    text-align:center;
+}
+
+.socials{
+    margin-top:20px;
+}
+
+.socials a{
+    margin:0 10px;
+    text-decoration:none;
+    color:var(--primary);
+    font-weight:bold;
+}
+
+footer{
+    text-align:center;
+    padding:2rem;
+    color:var(--gray);
+}
+</style>
+</head>
+<body>
+
+<header>
+    <div class="hero">
+        <img src="https://avatars.githubusercontent.com/u/9919?v=4" alt="Profile">
+        <h1>Your Name</h1>
+        <p>Developer • Data Analyst • Open Source Contributor</p>
+
+        <a href="https://github.com/yourusername" class="btn">
+            View GitHub
+        </a>
+    </div>
+</header>
+
+<section>
+    <h2 class="section-title">About Me</h2>
+    <div class="about">
+        <p>
+            I'm a passionate developer who enjoys building web
+            applications, analyzing data, and contributing to open-source
+            projects. I love creating efficient and user-friendly solutions.
+        </p>
+    </div>
+</section>
+
+<section>
+    <h2 class="section-title">Skills</h2>
+
+    <div class="skills">
+        <div class="skill">JavaScript</div>
+        <div class="skill">Python</div>
+        <div class="skill">R</div>
+        <div class="skill">SQL</div>
+        <div class="skill">React</div>
+        <div class="skill">Node.js</div>
+        <div class="skill">Git</div>
+        <div class="skill">Power BI</div>
+    </div>
+</section>
+
+<section>
+    <h2 class="section-title">Featured Projects</h2>
+
+    <div class="projects">
+
+        <div class="card">
+            <img src="https://picsum.photos/600/400?1">
+            <div class="card-content">
+                <h3>Project One</h3>
+                <p>A web application showcasing modern design and performance.</p>
+                <a href="#">GitHub Repository →</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://picsum.photos/600/400?2">
+            <div class="card-content">
+                <h3>Project Two</h3>
+                <p>Data analytics project with interactive visualizations.</p>
+                <a href="#">GitHub Repository →</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://picsum.photos/600/400?3">
+            <div class="card-content">
+                <h3>Project Three</h3>
+                <p>Open-source tool designed to automate workflows.</p>
+                <a href="#">GitHub Repository →</a>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<section>
+    <h2 class="section-title">Contact</h2>
+
+    <div class="contact">
+        <p>Let's connect and build something amazing.</p>
+
+        <div class="socials">
+            <a href="https://github.com/yourusername">GitHub</a>
+            <a href="https://linkedin.com/in/yourprofile">LinkedIn</a>
+            <a href="mailto:your@email.com">Email</a>
+        </div>
+    </div>
+</section>
+
+<footer>
+    © 2026 Your Name. Built with HTML & CSS.
+</footer>
+
+</body>
+</html>
